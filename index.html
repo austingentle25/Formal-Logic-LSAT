@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LSAT Formal Logic Trainer</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">⚖️ Formal Logic Trainer</div>
+      <div class="stats-bar">
+        <div class="stat">
+          <span class="stat-icon">🔥</span>
+          <span id="streak-count">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">⚡</span>
+          <span id="combo-count">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">🎯</span>
+          <span id="accuracy-count">0%</span>
+        </div>
+        <div class="level-block">
+          <span class="level-badge" id="level-badge">Lv 1</span>
+          <div class="xp-bar">
+            <div class="xp-fill" id="xp-fill"></div>
+          </div>
+          <span class="xp-label" id="xp-label">0 / 100 XP</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="app-footer">
+    Built for LSAT prep · Progress is saved locally in your browser
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
